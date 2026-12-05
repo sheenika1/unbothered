@@ -40,7 +40,17 @@ a{color:var(--gold)}
 @keyframes fl{50%{transform:translateY(-8px)}}
 @media(max-width:640px){.hero .in{grid-template-columns:1fr}.art{max-width:210px;order:-1}}
 </style>
-<header class="hero"><div class="in">
+<style>
+.arc{display:flex;align-items:center;gap:10px;max-width:1040px;margin:0 auto 16px;text-decoration:none;color:var(--gold,#C8A24E);font-size:13px;font-weight:500;width:fit-content;padding:4px 14px 4px 4px;border:1px solid #C8A24E55;border-radius:999px;background:#ffffff08;position:relative;z-index:2}
+.arc img{width:40px;height:40px;border-radius:50%;display:block;filter:drop-shadow(0 2px 6px #0008)}
+.arc span{opacity:.9}.arc:hover{background:#ffffff14}
+.artw{position:relative;max-width:300px;width:100%;margin:0 auto}
+.artw .muse{position:absolute;right:2%;bottom:4%;width:30%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid #C8A24E;box-shadow:0 10px 24px -8px #000c,0 0 18px -4px #E83D9166;opacity:.92}
+@media(max-width:640px){.artw{max-width:210px;order:-1}.arc{margin-left:auto;margin-right:auto}}
+</style>
+<header class="hero">
+<a class="arc" href="https://play.godsaccess.com" aria-label="Back to God's Access Arcade"><img src="arcade-logo.png" alt="God's Access Arcade logo" width="40" height="40"><span>Part of God's Access Arcade · all games</span></a>
+<div class="in">
   <div>
     <p class="logo" style="color:#c9a4ff;text-shadow:0 0 30px #b38cff55">Unbothered</p>
     <p class="by">by God's Access · stay in character, keep your peace</p>
